@@ -3,3 +3,6 @@
 
 # Main file to contain all the important keys and configurations
 config.py
+
+# Ignore the virtual environment folder
+venv/
