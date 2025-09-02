@@ -1,2 +1,5 @@
 # Envonment variables file
 .env
+
+# Main file to contain all the important keys and configurations
+config.py

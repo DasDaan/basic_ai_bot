@@ -1,6 +1,7 @@
 from openai import OpenAI
 import os
-from start import api_key
+from config import api_key
+from chatgpt_character import FIRST_SYSTEM_MESSAGE
 
 # TODO
 # ? vraag
@@ -11,7 +12,7 @@ client = OpenAI(api_key=api_key)
 
 #* Here we save the conversation history
 conversation = [
-    {"role": "system", "content": "Je bent een behulpzame AI-assistent."}
+    FIRST_SYSTEM_MESSAGE
 ]
 
 # We send a message to the GPT
